@@ -1,4 +1,5 @@
-Imagenes reales integradas para la web de Maria Rosa.
+Carpeta heredada del proyecto base.
+Actualmente la landing usa placeholders de src/assets.
 
 Archivos en uso:
 - dermapen-70.jpg

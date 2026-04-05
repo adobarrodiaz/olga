@@ -4,17 +4,17 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { label: "Experiencia", href: "#experiencia" },
   { label: "Servicios", href: "#servicios" },
-  { label: "Tarifas", href: "#tarifas" },
-  { label: "Filosofía", href: "#filosofia" },
-  { label: "Reseñas", href: "#resenas" },
+  { label: "Precios", href: "#tarifas" },
+  { label: "Metodo", href: "#filosofia" },
+  { label: "Resenas", href: "#resenas" },
   { label: "Contacto", href: "#contacto" },
 ];
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [lastY, setLastY] = useState(0);
   const [hidden, setHidden] = useState(false);
+  const [lastY, setLastY] = useState(0);
 
   useEffect(() => {
     const onScroll = () => {
@@ -32,11 +32,16 @@ export default function Header() {
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           hidden ? "-translate-y-full" : "translate-y-0"
-        } ${scrolled ? "bg-background/90 backdrop-blur-md border-b border-border" : ""}`}
+        } ${scrolled ? "bg-background/85 backdrop-blur-xl border-b border-primary/20 shadow-[0_14px_42px_-28px_rgba(194,107,165,0.42)]" : ""}`}
       >
         <div className="container mx-auto flex items-center justify-between py-5 px-6">
-          <a href="#" className="font-heading text-2xl md:text-3xl font-light tracking-wider text-foreground">
-            MARIA ROSA
+          <a href="#" className="leading-none text-foreground">
+            <span className="block text-[0.62rem] md:text-[0.68rem] tracking-[0.35em] uppercase text-primary font-body mb-1">
+              Centro de estetica
+            </span>
+            <span className="font-heading text-2xl md:text-3xl font-medium tracking-[0.1em]">
+              OLGA DIAZ
+            </span>
           </a>
 
           <nav className="hidden md:flex items-center gap-8">
@@ -44,7 +49,7 @@ export default function Header() {
               <a
                 key={l.href}
                 href={l.href}
-                className="text-sm font-body tracking-widest uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
+                className="text-[0.72rem] font-body tracking-[0.24em] uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
               >
                 {l.label}
               </a>
@@ -52,10 +57,12 @@ export default function Header() {
           </nav>
 
           <a
-            href="#contacto"
-            className="hidden md:inline-flex px-6 py-2.5 border border-primary/40 text-sm tracking-widest uppercase text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+            href="https://wa.me/34915265281"
+            target="_blank"
+            rel="noreferrer"
+            className="hidden md:inline-flex cta-shine px-6 py-2.5 border border-primary/60 text-[0.72rem] tracking-[0.24em] uppercase text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300"
           >
-            Reservar
+            WhatsApp cita
           </a>
 
           <button
@@ -93,11 +100,13 @@ export default function Header() {
           </a>
         ))}
         <a
-          href="#contacto"
+          href="https://wa.me/34915265281"
+          target="_blank"
+          rel="noreferrer"
           onClick={() => setMobileOpen(false)}
-          className="mt-4 px-8 py-3 border border-primary/40 text-sm tracking-widest uppercase text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+          className="mt-4 cta-shine px-8 py-3 border border-primary/50 text-sm tracking-widest uppercase text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300"
         >
-          Reservar cita
+          Reservar por WhatsApp
         </a>
       </div>
     </>

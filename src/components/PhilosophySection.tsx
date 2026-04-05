@@ -1,10 +1,10 @@
 import { Heart, Target, Smile, ShieldCheck } from "lucide-react";
 
 const pillars = [
-  { icon: Heart, title: "Personalización total", desc: "Cada protocolo se adapta a las necesidades únicas de tu piel" },
-  { icon: Target, title: "Resultados reales", desc: "Técnicas probadas que transforman visiblemente" },
-  { icon: Smile, title: "Experiencia relajante", desc: "Un espacio donde desconectar es parte del tratamiento" },
-  { icon: ShieldCheck, title: "Profesionalidad", desc: "Formación continua y compromiso con la excelencia" },
+  { icon: Heart, title: "Cercania", desc: "Atencion amable para que te sientas comoda en cada paso" },
+  { icon: Target, title: "Precision", desc: "Trabajo fino en depilacion, cejas y pestanas" },
+  { icon: Smile, title: "Confianza", desc: "Clientes que repiten durante anos por resultados consistentes" },
+  { icon: ShieldCheck, title: "Profesionalidad", desc: "Metodo claro, higiene y recomendaciones honestas" },
 ];
 
 export default function PhilosophySection() {
@@ -14,10 +14,10 @@ export default function PhilosophySection() {
         <div className="text-center mb-20">
           <p className="reveal text-sm tracking-[0.3em] uppercase text-primary mb-4">Nuestra filosofía</p>
           <h2 className="reveal reveal-delay-1 font-heading text-3xl md:text-5xl font-light leading-tight max-w-3xl mx-auto">
-            No creemos en tratamientos genéricos
+            Tratamientos honestos, sin prisas y con criterio profesional
           </h2>
           <p className="reveal reveal-delay-2 font-heading text-xl md:text-2xl italic text-muted-foreground mt-4">
-            Cada piel tiene su historia, y cada tratamiento su propósito.
+            Tu confianza vale mas que cualquier promesa vacia.
           </p>
         </div>
 
